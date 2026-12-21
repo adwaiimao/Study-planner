@@ -23,14 +23,6 @@ An offline Windows desktop study planner for Kerala State Board Plus Two Compute
 ## Tentative exam dates
 Editable in the app. The official timetable is authoritative.
 
-| Subject | Date (2027) |
-|---|---|
-| Hindi | 2 March |
-| Chemistry | 8 March |
-| Physics | 12 March |
-| Mathematics | 17 March |
-| English | 22 March |
-| Computer Science | 30 March |
 
 ## Run from source
 Requires Python 3.12 or newer.
